@@ -1886,6 +1886,7 @@ void retro_run(void) {
 }
 
 void retro_reset(void) {
+	// The reset button.
 	psxReset(psx);
 	psx->fastBoot = psx->disc && isOn("arq_psx_fast_boot");
 }
